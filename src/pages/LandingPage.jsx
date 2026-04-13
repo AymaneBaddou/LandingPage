@@ -62,7 +62,7 @@ const LandingPage = () => {
         {/* Header Area: Logo, Title, Subtitle */}
         <div className="flex flex-col items-center space-y-6 text-center">
           {/* Logo Placeholder */}
-          <img src="/public/aui-logo.png" alt="AUI" className="h-30 w-auto object-contain" />
+          <img src='url(/aui-logo.png)' alt="AUI" className="h-30 w-auto object-contain" />
           {/* USER INSTRUCTION: Replace src path above with your actual AUI logo file */}
 
           {/* Main Title */}
